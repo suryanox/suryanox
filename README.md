@@ -19,4 +19,4 @@ Small devtools built around my daily workflows.
 
 ## Writing
 
-- [Read my writings](https://suryanox.github.io/craft/)
+- <a href="https://suryanox.github.io/craft/" target="_blank" rel="noopener noreferrer">Read my writings</a>
