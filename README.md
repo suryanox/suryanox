@@ -9,7 +9,7 @@ I build distributed systems and bring AI into travel tech professionally, while 
 - [mimic](https://github.com/suryanox/mimic) Voice cloning and realistic speech generation.
 - [lingo-lens](https://github.com/suryanox/lingo-lens) On-device translation, written in Rust.
 
-## Tools I Use
+## Other Projects
 
 Small devtools built around my daily workflows.
 
